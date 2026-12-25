@@ -1,18 +1,5 @@
 # Huangli Source Check
 
-## 2026-11-01 - diff
-
-- `black_yellow`
-  - local: 黑道日
-  - rilu: 黄道日
-- `twelve_officer`
-  - local: 执
-  - rilu: 定
-
-## 2026-11-16 - ok
-
-No sampled differences.
-
 ## 2026-12-01 - diff
 
 - `black_yellow`
@@ -39,3 +26,19 @@ No sampled differences.
 - `ji`
   - local: ['诸事不宜']
   - rilu: ['嫁娶', '开市', '移徙', '入宅', '动土', '安葬']
+
+## 2027-01-16 - diff
+
+- `yi`
+  - local: ['覃恩', '雪冤', '恤孤茕', '解除']
+  - rilu: ['疗病', '破屋坏垣', '破土', '余事勿取']
+- `ji`
+  - local: ['剃头', '冠带', '修置产室', '开渠', '穿井', '安碓硙', '平治道涂', '伐木', '畋猎', '启攒', '取鱼', '塞穴', '整容', '整手足甲', '修饰垣墙', '筑堤防', '鼓铸', '布政事', '补垣']
+  - rilu: ['诸事不宜']
+- `black_yellow`
+  - local: 黑道日
+  - rilu: 黄道日
+
+## 2027-01-31 - ok
+
+No sampled differences.
